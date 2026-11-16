@@ -1,0 +1,12 @@
+{
+  "raw_rows": 5102,
+  "raw_channels": 113,
+  "storage_bands": 1,
+  "raw_classes": 22,
+  "roof_before_deduplication": 2439,
+  "roof_records": 1933,
+  "source_classes": 9,
+  "line_b_records": 870,
+  "wavelength_min": 455.0,
+  "wavelength_max": 2449.0
+}

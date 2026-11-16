@@ -1,0 +1,378 @@
+{
+  "classes": [
+    "MetalSheet",
+    "ClayTiles",
+    "AmorphousMembrane",
+    "AmorphousAsphalt",
+    "Concrete"
+  ],
+  "confusion_lda_first_repeat": {
+    "Full hyperspectral (113)": [
+      [
+        340,
+        0,
+        7,
+        55,
+        0
+      ],
+      [
+        0,
+        425,
+        0,
+        11,
+        11
+      ],
+      [
+        0,
+        0,
+        450,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        332,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        276
+      ]
+    ],
+    "RGB (WorldView-style)": [
+      [
+        199,
+        0,
+        138,
+        65,
+        0
+      ],
+      [
+        0,
+        316,
+        1,
+        123,
+        7
+      ],
+      [
+        147,
+        0,
+        312,
+        7,
+        2
+      ],
+      [
+        0,
+        61,
+        0,
+        269,
+        2
+      ],
+      [
+        6,
+        120,
+        10,
+        129,
+        19
+      ]
+    ],
+    "RGB+NIR": [
+      [
+        209,
+        0,
+        134,
+        59,
+        0
+      ],
+      [
+        0,
+        328,
+        1,
+        110,
+        8
+      ],
+      [
+        106,
+        15,
+        333,
+        13,
+        1
+      ],
+      [
+        0,
+        50,
+        0,
+        279,
+        3
+      ],
+      [
+        0,
+        121,
+        13,
+        97,
+        53
+      ]
+    ],
+    "Sentinel-2 (10 bands)": [
+      [
+        324,
+        0,
+        14,
+        64,
+        0
+      ],
+      [
+        0,
+        415,
+        0,
+        1,
+        31
+      ],
+      [
+        0,
+        0,
+        442,
+        14,
+        12
+      ],
+      [
+        0,
+        0,
+        0,
+        327,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        274
+      ]
+    ],
+    "WorldView-3 VNIR+SWIR": [
+      [
+        313,
+        2,
+        13,
+        74,
+        0
+      ],
+      [
+        0,
+        418,
+        0,
+        3,
+        26
+      ],
+      [
+        0,
+        0,
+        437,
+        18,
+        13
+      ],
+      [
+        0,
+        0,
+        0,
+        332,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        276
+      ]
+    ]
+  },
+  "jm_distance": {
+    "Full hyperspectral (113)": {
+      "MetalSheet|ClayTiles": 1.9999999999927927,
+      "MetalSheet|AmorphousMembrane": 1.9999999999999964,
+      "MetalSheet|AmorphousAsphalt": 1.9999999999999976,
+      "MetalSheet|Concrete": 2.0,
+      "ClayTiles|AmorphousMembrane": 1.9999999999999993,
+      "ClayTiles|AmorphousAsphalt": 1.9999999999999407,
+      "ClayTiles|Concrete": 1.9999999999998355,
+      "AmorphousMembrane|AmorphousAsphalt": 2.0,
+      "AmorphousMembrane|Concrete": 2.0,
+      "AmorphousAsphalt|Concrete": 1.9999999999975013
+    },
+    "RGB (WorldView-style)": {
+      "MetalSheet|ClayTiles": 1.8831424140043729,
+      "MetalSheet|AmorphousMembrane": 0.6310014094949639,
+      "MetalSheet|AmorphousAsphalt": 1.7993943215514845,
+      "MetalSheet|Concrete": 1.592623978804974,
+      "ClayTiles|AmorphousMembrane": 1.8872220824636008,
+      "ClayTiles|AmorphousAsphalt": 0.8598979389077224,
+      "ClayTiles|Concrete": 0.8753532004911164,
+      "AmorphousMembrane|AmorphousAsphalt": 1.7858461271134054,
+      "AmorphousMembrane|Concrete": 1.5479372462338707,
+      "AmorphousAsphalt|Concrete": 1.35176974683587
+    },
+    "RGB+NIR": {
+      "MetalSheet|ClayTiles": 1.9643213033201081,
+      "MetalSheet|AmorphousMembrane": 1.3095925922290261,
+      "MetalSheet|AmorphousAsphalt": 1.8547907342006338,
+      "MetalSheet|Concrete": 1.9578901445331731,
+      "ClayTiles|AmorphousMembrane": 1.938393853520502,
+      "ClayTiles|AmorphousAsphalt": 1.7449353660723292,
+      "ClayTiles|Concrete": 1.261001134545332,
+      "AmorphousMembrane|AmorphousAsphalt": 1.9115023400357205,
+      "AmorphousMembrane|Concrete": 1.7954170238336156,
+      "AmorphousAsphalt|Concrete": 1.8064428098326824
+    },
+    "Sentinel-2 (10 bands)": {
+      "MetalSheet|ClayTiles": 1.9980694281780549,
+      "MetalSheet|AmorphousMembrane": 1.9621016200560335,
+      "MetalSheet|AmorphousAsphalt": 1.9903418897822183,
+      "MetalSheet|Concrete": 1.9988170943512962,
+      "ClayTiles|AmorphousMembrane": 1.999407616890692,
+      "ClayTiles|AmorphousAsphalt": 1.9984014212533923,
+      "ClayTiles|Concrete": 1.9868921660367802,
+      "AmorphousMembrane|AmorphousAsphalt": 1.994648861673457,
+      "AmorphousMembrane|Concrete": 1.9962995062337798,
+      "AmorphousAsphalt|Concrete": 1.9925986556067121
+    },
+    "WorldView-3 VNIR+SWIR": {
+      "MetalSheet|ClayTiles": 1.9986223341706788,
+      "MetalSheet|AmorphousMembrane": 1.9957254030069247,
+      "MetalSheet|AmorphousAsphalt": 1.9958594698730276,
+      "MetalSheet|Concrete": 1.9999615265200767,
+      "ClayTiles|AmorphousMembrane": 1.999921767224862,
+      "ClayTiles|AmorphousAsphalt": 1.998476072124661,
+      "ClayTiles|Concrete": 1.9994789981264138,
+      "AmorphousMembrane|AmorphousAsphalt": 1.9991808202628125,
+      "AmorphousMembrane|Concrete": 1.997202278644889,
+      "AmorphousAsphalt|Concrete": 1.9983663501630269
+    }
+  },
+  "seed": 20260907,
+  "sensors": {
+    "RGB (WorldView-style)": [
+      [
+        450,
+        510
+      ],
+      [
+        510,
+        580
+      ],
+      [
+        630,
+        690
+      ]
+    ],
+    "RGB+NIR": [
+      [
+        450,
+        510
+      ],
+      [
+        510,
+        580
+      ],
+      [
+        630,
+        690
+      ],
+      [
+        770,
+        895
+      ]
+    ],
+    "Sentinel-2 (10 bands)": [
+      [
+        458,
+        523
+      ],
+      [
+        543,
+        578
+      ],
+      [
+        650,
+        680
+      ],
+      [
+        698,
+        713
+      ],
+      [
+        733,
+        748
+      ],
+      [
+        773,
+        793
+      ],
+      [
+        785,
+        900
+      ],
+      [
+        855,
+        875
+      ],
+      [
+        1565,
+        1655
+      ],
+      [
+        2100,
+        2280
+      ]
+    ],
+    "WorldView-3 VNIR+SWIR": [
+      [
+        450,
+        510
+      ],
+      [
+        510,
+        580
+      ],
+      [
+        630,
+        690
+      ],
+      [
+        770,
+        895
+      ],
+      [
+        1550,
+        1590
+      ],
+      [
+        1640,
+        1680
+      ],
+      [
+        2145,
+        2185
+      ],
+      [
+        2185,
+        2225
+      ],
+      [
+        2235,
+        2285
+      ],
+      [
+        2295,
+        2365
+      ]
+    ]
+  },
+  "note": "Exploratory. Repeated stratified 5-fold x5. No physical-roof grouping available."
+}

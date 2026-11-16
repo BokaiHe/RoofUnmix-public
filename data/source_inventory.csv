@@ -1,0 +1,23 @@
+Material_code,Raw_spectra,description,Retained_roof_spectra,Line_A_group
+BSAN,31,Sand,0,Not used
+BSOI,96,Bare Soil,0,Not used
+FASP,339,Asphalt,0,Not used
+FKUN,264,PE (artificial turf),0,Not used
+FTAR,75,PU (tartan track),0,Not used
+PCON,167,Concrete (pavement),0,Not used
+PRLC,161,Gravel (pavement),0,Not used
+RALU,187,Aluminum,155,MetalSheet
+RBIT,400,Bitumen,317,AmorphousAsphalt
+RCON,352,Concrete (roof),284,Concrete
+RCOP,164,Copper,129,MetalSheet
+RPOL,358,PE (roof),286,AmorphousMembrane
+RPVC,231,PVC,182,AmorphousMembrane
+RTAR,15,Tar paper,15,AmorphousAsphalt
+RTIL,589,Clay ceramic (roof),447,ClayTiles
+RZIN,143,Zinc,118,MetalSheet
+VCON,248,Coniferous tree/shrub,0,Not used
+VDEC,277,Broadleaf tree/shrub,0,Not used
+VLAW,434,Lawn,0,Not used
+WPON,183,Lake/pond,0,Not used
+WPOO,34,Pool,0,Not used
+WRIV,354,Stream,0,Not used

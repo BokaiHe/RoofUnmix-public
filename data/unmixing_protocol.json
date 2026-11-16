@@ -1,0 +1,138 @@
+{
+  "study": "Public two-endmember MESMA band-ablation reproduction",
+  "subtypes": {
+    "metal": [
+      "RALU",
+      "RCOP",
+      "RZIN"
+    ],
+    "membrane": [
+      "RPVC",
+      "RPOL"
+    ]
+  },
+  "training_records_per_subtype": 75,
+  "development_pairs": 24,
+  "test_pairs": 50,
+  "test_stratum_counts": {
+    "RALU_RPOL": 9,
+    "RALU_RPVC": 9,
+    "RCOP_RPOL": 8,
+    "RCOP_RPVC": 8,
+    "RZIN_RPOL": 8,
+    "RZIN_RPVC": 8
+  },
+  "true_membrane_fractions": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "views": {
+    "Full": null,
+    "S2_10": [
+      [
+        458,
+        523
+      ],
+      [
+        543,
+        578
+      ],
+      [
+        650,
+        680
+      ],
+      [
+        698,
+        713
+      ],
+      [
+        733,
+        748
+      ],
+      [
+        773,
+        793
+      ],
+      [
+        785,
+        900
+      ],
+      [
+        855,
+        875
+      ],
+      [
+        1565,
+        1655
+      ],
+      [
+        2100,
+        2280
+      ]
+    ],
+    "RGB_SWIR": [
+      [
+        458,
+        523
+      ],
+      [
+        543,
+        578
+      ],
+      [
+        650,
+        680
+      ],
+      [
+        1565,
+        1655
+      ],
+      [
+        2100,
+        2280
+      ]
+    ],
+    "RGB": [
+      [
+        458,
+        523
+      ],
+      [
+        543,
+        578
+      ],
+      [
+        650,
+        680
+      ]
+    ]
+  },
+  "full_channel_count": 113,
+  "methods": [
+    "MESMA",
+    "Mean CLS",
+    "Constant 50/50"
+  ],
+  "setting_selection": "Reuse the historical full-spectrum development choice B=20, fixed across views; no retuning in this release",
+  "mesma_bundle_size_per_subtype": 20,
+  "artificial_measurement_noise": false,
+  "metric": "Mean across pairs of within-pair mean absolute membrane coefficient error, in percentage points",
+  "primary_contrast": "RGB error minus RGB_SWIR error; positive favors added SWIR",
+  "bootstrap_resamples": 10000,
+  "bootstrap_unit": "Spectrum pair, resampled within six subtype-pair strata; matched indices across conditions",
+  "interval": "Pointwise percentile 95% interval; exploratory, not multiplicity-adjusted",
+  "local_export_checks": {
+    "frozen_input_hashes_match": true,
+    "record_splits_disjoint": true,
+    "test_spectra_unique": true,
+    "saved_result_hash_matches_completion": true,
+    "case_rows": 3000,
+    "failed_cases": 0
+  },
+  "disclosure": "Public baseline implementation, measured input spectra with local record IDs, fixed pairs and reference outputs. No unpublished unmixing method is included.",
+  "bootstrap_seed": 20260910,
+  "implementation": "Fixed two-component MESMA: one metal and one membrane per candidate; nonnegative sum-to-one least squares; minimum residual selection; no shade or variable component count"
+}

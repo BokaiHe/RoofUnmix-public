@@ -1,0 +1,59 @@
+{
+  "views": [
+    {
+      "view": "Full",
+      "records": 1933,
+      "bands": 113,
+      "jm_saved": 1.9999999999999964,
+      "jm_verified": 1.9999999999999964,
+      "axis_limits": [
+        [
+          -7.176971959512954,
+          10.071273348476518
+        ],
+        [
+          -5.743239107756166,
+          3.594631757156235
+        ]
+      ]
+    },
+    {
+      "view": "S2_10",
+      "records": 1933,
+      "bands": 10,
+      "jm_saved": 1.9621016200560335,
+      "jm_verified": 1.9621016200560335,
+      "axis_limits": [
+        [
+          -5.917055418161446,
+          7.8636774004576235
+        ],
+        [
+          -3.245071089696281,
+          5.697335599200291
+        ]
+      ]
+    },
+    {
+      "view": "RGB",
+      "records": 1933,
+      "bands": 3,
+      "jm_saved": 0.6310014094949639,
+      "jm_verified": 0.6310014094949639,
+      "axis_limits": [
+        [
+          -3.506605466300543,
+          6.970280570335375
+        ],
+        [
+          -3.3711287103889838,
+          3.6958190285077985
+        ]
+      ]
+    }
+  ],
+  "projection": "Fisher generalized eigenvectors; shrinkage 0.15; first two axes",
+  "no_pca": true,
+  "all_records": true,
+  "ellipse": "95% Gaussian contour, df=2"
+}

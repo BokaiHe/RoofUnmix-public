@@ -1,0 +1,10 @@
+material_code,material_name,retained_spectra,analysis_group
+RALU,Aluminum,155,MetalSheet
+RBIT,Bitumen,317,AmorphousAsphalt
+RCON,Concrete (roof),284,Concrete
+RCOP,Copper,129,MetalSheet
+RPOL,PE (roof),286,AmorphousMembrane
+RPVC,PVC,182,AmorphousMembrane
+RTAR,Tar paper,15,AmorphousAsphalt
+RTIL,Clay ceramic (roof),447,ClayTiles
+RZIN,Zinc,118,MetalSheet
