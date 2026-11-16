@@ -56,4 +56,8 @@ python -m pip install -r requirements.txt
 
 Then open [the notebook](notebooks/RoofUnmix_Story.ipynb) and run all cells. Figures are saved to `figures/`.
 
-Details: [methods](docs/METHODS.md) · [data sources and attribution](docs/DATA_SOURCES.md). Spectra © Heiden et al. (2024), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Details: [methods](docs/METHODS.md) · [data sources and attribution](docs/DATA_SOURCES.md).
+
+## License
+
+Code and text: [MIT](LICENSE). The spectra in `data/` (Heiden et al., 2024) and `figures/jilge2017_figure2.jpg` (Jilge et al., 2017) remain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

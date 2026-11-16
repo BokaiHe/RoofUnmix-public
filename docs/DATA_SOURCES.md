@@ -32,4 +32,4 @@ RoofNet motivates the questions; none of its imagery, labels, model weights, cod
 
 ## License
 
-The redistributed DLR data keep their CC BY 4.0 license. A license for the code and text has not yet been chosen.
+Code and text in this repository are released under the [MIT License](../LICENSE). The redistributed DLR spectra and the reproduced Jilge et al. (2017) figure keep their CC BY 4.0 license.
